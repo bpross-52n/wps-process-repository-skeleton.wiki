@@ -16,7 +16,7 @@ Example:
 
 | Header| Value|
 | ------------- |-------------| 
-| Authorization | Bearer eyJ0eXAiOiJKV1QiLCJhbGc ... OJDVcA | 
+| Authorization | Bearer 9dd58ddf-...6e6aae87 | 
 
 Example Execute-request:
 
