@@ -21,18 +21,81 @@ Example:
 Example Execute-request:
 
 ````
+<?xml version="1.0" encoding="UTF-8"?>
 <Execute version="2.0.0" service="WPS" response="document" mode="sync"
-	xmlns="http://www.opengis.net/wps/2.0" xmlns:ns="http://www.opengis.net/ows/2.0"
-	xmlns:xlin="http://www.w3.org/1999/xlink">
-	<ns:Identifier>org.n52.geoprocessing.project.testbed14.gait.GenericGaitToolAlgorithm</ns:Identifier>
-	<Input id="input-features">
-		<Reference mimeType="application/x-zipped-shp"
-			xlin:href="http://geoprocessing.demo.52north.org:8080/data/sample-points-wgs84.zip" />
-	</Input>
-	<Output id="attribution-errors" mimeType="application/zip"
-		transmission="reference" />
-	<Output id="condition-reports" mimeType="application/zip"
-		transmission="reference" />
+  xmlns="http://www.opengis.net/wps/2.0" xmlns:ns="http://www.opengis.net/ows/2.0"
+  xmlns:xlin="http://www.w3.org/1999/xlink">
+  <ns:Identifier>org.n52.geoprocessing.project.testbed14.gait.GenericGaitToolAlgorithm</ns:Identifier>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:AgricultureSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:CultureSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:FacilitySrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:HydrographySrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:InformationPnt&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:RecreationSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:SettlementSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:StructurePnt&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:StructureSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:TransportationGroundCrv&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:TransportationGroundSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:UtilityInfrastructureSrf&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_A&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_L&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Input id="input-features">
+    <Reference mimeType="application/x-zipped-shp"
+      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_P&amp;outputFormat=SHAPE-ZIP" />
+  </Input>
+  <Output id="attribution-errors" mimeType="application/zip"
+    transmission="reference" />
+  <Output id="condition-reports" mimeType="application/zip"
+    transmission="reference" />
+  <Output id="QACR_file" mimeType="application/msword"
+    transmission="reference" />
+  <Output id="consolidated1LN" mimeType="application/x-zipped-shp"
+    transmission="reference" />
+  <Output id="consolidated1PT" mimeType="application/x-zipped-shp"
+    transmission="reference" />
 </Execute>
 ````
 
@@ -41,12 +104,21 @@ Example Execute-response:
 ````
 <?xml version="1.0" encoding="UTF-8"?>
 <wps:Result xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlin="http://www.w3.org/1999/xlink" xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd">
-    <wps:JobID>c019dc04-62dc-40a8-b025-8d2595c8ac5a</wps:JobID>
+    <wps:JobID>24b50326-ec1b-48d6-962a-ed36f63c4016</wps:JobID>
     <wps:Output id="attribution-errors">
-        <wps:Reference mimeType="application/zip" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=c019dc04-62dc-40a8-b025-8d2595c8ac5aattribution-errors.46ac6011-b349-48f9-b368-2f0d2be4ac22"/>
+        <wps:Reference mimeType="application/zip" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=24b50326-ec1b-48d6-962a-ed36f63c4016attribution-errors.1ee6a943-7de7-44c7-afa0-9394c201ddf5"/>
     </wps:Output>
     <wps:Output id="condition-reports">
-        <wps:Reference mimeType="application/zip" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=c019dc04-62dc-40a8-b025-8d2595c8ac5acondition-reports.9ed56f86-b3fc-4b35-8b26-105d690b986e"/>
+        <wps:Reference mimeType="application/zip" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=24b50326-ec1b-48d6-962a-ed36f63c4016condition-reports.722eb125-e91b-472a-8d5d-24f041e3a06f"/>
+    </wps:Output>
+    <wps:Output id="QACR_file">
+        <wps:Reference mimeType="application/msword" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=24b50326-ec1b-48d6-962a-ed36f63c4016QACR_file.d4fe3d93-d3d3-4c4e-bd04-a013775639ac"/>
+    </wps:Output>
+    <wps:Output id="consolidated1LN">
+        <wps:Reference mimeType="application/x-zipped-shp" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=24b50326-ec1b-48d6-962a-ed36f63c4016consolidated1LN.3271548d-8ad3-45ef-a0f7-df2dc87de2cd"/>
+    </wps:Output>
+    <wps:Output id="consolidated1PT">
+        <wps:Reference mimeType="application/x-zipped-shp" xlin:href="https://testbed.dev.52north.org/tb14-d146-secured/service/wps?request=GetOutput&amp;version=2.0.0&amp;service=WPS&amp;id=24b50326-ec1b-48d6-962a-ed36f63c4016consolidated1PT.8bcd2aba-ab1c-4a75-a348-eccca537be11"/>
     </wps:Output>
 </wps:Result>
 ````
