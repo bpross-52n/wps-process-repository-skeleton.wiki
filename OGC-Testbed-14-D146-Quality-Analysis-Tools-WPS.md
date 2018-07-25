@@ -135,3 +135,7 @@ Example Execute-response:
 The following image shows the consolidated line and point features:
 
 ![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/D146-consolidated-features.png)
+
+Condition reports are returned as a Word document, which looks like the following:
+
+![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/D146-condition-report.png)
