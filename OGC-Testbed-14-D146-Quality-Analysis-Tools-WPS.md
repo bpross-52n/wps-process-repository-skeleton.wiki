@@ -1,7 +1,16 @@
 This page describes the OGC Testbed-14 D146 Quality Analysis Tools WPS developed by 52°North.
 
 ### Implementation
-TBD
+
+The component was implemented as an extension for the 52°North WPS 4.0. The code can be found in this repository in the project/testbed14/D146 branch.
+
+The following image shows the high-level architecture of the component:
+
+![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/TB14-D146.png)
+
+The following sequence of steps is performed, including an initial security check:
+
+![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/TB14-D146.png)
 
 ### Demo Endpoint
 The Quality Analysis Tools WPS is deployed here:
