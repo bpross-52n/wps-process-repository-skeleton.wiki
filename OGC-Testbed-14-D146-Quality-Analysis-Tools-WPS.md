@@ -10,7 +10,7 @@ The following image shows the high-level architecture of the component:
 
 The following sequence of steps is performed, including an initial security check:
 
-![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/TB14-D146.png)
+![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/D146%20Sequence.png)
 
 ### Demo Endpoint
 The Quality Analysis Tools WPS is deployed here:
