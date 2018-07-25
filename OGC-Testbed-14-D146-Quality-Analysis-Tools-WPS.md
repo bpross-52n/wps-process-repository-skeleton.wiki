@@ -132,3 +132,6 @@ Example Execute-response:
 </wps:Result>
 ````
 
+The following image shows the consolidated line and point features:
+
+![](https://github.com/bpross-52n/D026-Workflow_Engineering_Report/blob/qatools/images/D146-consolidated-features.png)
