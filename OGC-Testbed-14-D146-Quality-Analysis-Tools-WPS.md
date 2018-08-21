@@ -37,63 +37,63 @@ Example Execute-request:
   <ns:Identifier>org.n52.geoprocessing.project.testbed14.gait.GenericGaitToolAlgorithm</ns:Identifier>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:AgricultureSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:AgricultureSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:CultureSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:CultureSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:FacilitySrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:FacilitySrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:HydrographySrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:HydrographySrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:InformationPnt&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:InformationPnt&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:RecreationSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:RecreationSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:SettlementSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:SettlementSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:StructurePnt&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:StructurePnt&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:StructureSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:StructureSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:TransportationGroundCrv&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:TransportationGroundCrv&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:TransportationGroundSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:TransportationGroundSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:UtilityInfrastructureSrf&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:UtilityInfrastructureSrf&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_A&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_A&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_L&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_L&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Input id="input-features">
     <Reference mimeType="application/x-zipped-shp"
-      xlin:href="http://testbed.dev.52north.org/geoserver/tb14/ows?service=WFS&amp;version=1.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_P&amp;outputFormat=SHAPE-ZIP" />
+      xlin:href="http://testbed.dev.52north.org:80/tb14-d132-secured/service/wfs?service=WFS&amp;version=2.0.0&amp;request=GetFeature&amp;typeName=tb14:o2s_P&amp;outputFormat=SHAPE-ZIP" />
   </Input>
   <Output id="attribution-errors" mimeType="application/zip"
     transmission="reference" />
@@ -102,8 +102,6 @@ Example Execute-request:
   <Output id="QACR_file" mimeType="application/msword"
     transmission="reference" />
   <Output id="consolidated1LN" mimeType="application/x-zipped-shp"
-    transmission="reference" />
-  <Output id="consolidated1PT" mimeType="application/x-zipped-shp"
     transmission="reference" />
 </Execute>
 ````
